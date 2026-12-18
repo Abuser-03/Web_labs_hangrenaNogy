@@ -1,12 +1,8 @@
-# ============================================================
-# .gitignore для сдачи лабораторных работ (laba-1, laba-2, laba-3)
-# В репозиторий должен попадать только исходный код проектов.
-# ============================================================
 
-# Зависимости
+
 node_modules/
 
-# Сборка и кэши
+
 dist/
 .next/
 out/
@@ -18,19 +14,18 @@ build/
 *.tsbuildinfo
 .eslintcache
 
-# Тесты и покрытие
 coverage/
 .nyc_output/
 test-results/
 playwright-report/
 blob-report/
 
-# Переменные окружения и секреты
+
 .env
 .env.*
 !.env.example
 
-# Документация, ответы, отчёты, скриншоты и служебные материалы
+
 *.md
 *.docx
 *.pdf
@@ -42,14 +37,13 @@ __pycache__/
 *.pyc
 *.pyo
 
-# Логи
+
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# ОС и редакторы
 .DS_Store
 Thumbs.db
 desktop.ini
@@ -58,6 +52,5 @@ desktop.ini
 *.swp
 *.swo
 
-# Прочее
 .vercel/
 *.zip
