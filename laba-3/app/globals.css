@@ -1,0 +1,32 @@
+body {
+  background-color: #eef2f6;
+}
+
+.card {
+  border: 0;
+  border-radius: 12px;
+}
+
+.table th {
+  white-space: nowrap;
+}
+
+.kartochka-korziny {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.kartochka-korziny:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.12) !important;
+}
+
+.kartinka-tovara {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.ekran-zagruzki {
+  min-height: 45vh;
+}
